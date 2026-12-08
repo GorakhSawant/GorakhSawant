@@ -50,8 +50,3 @@ I'm an **SDET with 4 years of experience** building test automation for cloud-na
 - 🔭 Working as an **SDET at Verantos** on an AI-native clinical data platform
 - 🌱 Going deeper into **agentic AI testing** and **LLM evaluation**
 - 📫 Reach me at **gorakh.r.sawant@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/gorakhsawant)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GorakhSawant&show_icons=true&hide_border=true" alt="GitHub stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GorakhSawant&layout=compact&hide_border=true" alt="Top languages" height="160">
-</p>
